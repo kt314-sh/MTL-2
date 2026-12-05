@@ -27,6 +27,10 @@ MTL-2 - Это портативное энергоэкономичное уст�
 
 
 ##  Software MeshCore
+Web Flasher [MeshCore.spb.ru](https://meshcore.spb.ru/flasher/#/mtl-2/)
+
+The software was developed by [AleXXX](https://github.com/alexxxst/) [MTL-2](https://github.com/alexxxst/MeshCore/tree/main/variants/mtl_2)
+
 The software was developed by [VladelfPv](https://github.com/VladelfPv)  [MTLmicro](https://github.com/VladelfPv/MeshCoreMTL.git) 
 
 ##  Software Meshtastic
